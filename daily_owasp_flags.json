@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-07T00:00:00Z",
   "source": "VerditNxtGen Ghost Swarm",
-  "total_runs": 165047,
+  "total_runs": 165065,
   "flags_detected": 3,
   "daily_owasp_flags": [
     {
@@ -1270,7 +1270,7 @@
         "sol-tomorrow-forecast",
         "undervisited-radar-20261205"
       ],
-      "occurrences": 2924
+      "occurrences": 2925
     }
   ],
   "informational_flags": [
