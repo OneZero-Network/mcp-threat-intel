@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-07T00:00:00Z",
   "source": "VerditNxtGen Ghost Swarm",
-  "total_runs": 165829,
+  "total_runs": 165875,
   "flags_detected": 3,
   "daily_owasp_flags": [
     {
@@ -1271,7 +1271,7 @@
         "undervisited-radar-20261205",
         "mmu-academic-agent"
       ],
-      "occurrences": 2940
+      "occurrences": 2941
     }
   ],
   "informational_flags": [
@@ -5673,7 +5673,7 @@
         "agent-trace",
         "bargainscout-ai"
       ],
-      "occurrences": 141280
+      "occurrences": 141326
     }
   ],
   "informational_note": "LLM03 fires on every tool built from source (a local build has no registry digest by construction). It is provenance, not a vulnerability, and is excluded from flags_detected, the certification gate, and threat advisories."
