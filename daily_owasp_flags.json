@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-14T00:00:00Z",
   "source": "VerditNxtGen Ghost Swarm",
-  "total_runs": 171708,
+  "total_runs": 171796,
   "flags_detected": 3,
   "daily_owasp_flags": [
     {
@@ -1178,9 +1178,10 @@
         "news-image-20261205",
         "sol-tomorrow-forecast",
         "undervisited-radar-20261205",
-        "mmu-academic-agent"
+        "mmu-academic-agent",
+        "my-qwen-agent"
       ],
-      "occurrences": 3080
+      "occurrences": 3082
     },
     {
       "flag": "LLM08",
@@ -5672,9 +5673,55 @@
         "gxworks2-mcp",
         "agent-trace",
         "bargainscout-ai",
-        "serena"
+        "serena",
+        "agent-trace-mcp-server",
+        "agent-eval-mcp-server",
+        "llm-cost-mcp-server",
+        "mcp-guard-mcp-server",
+        "prompt-diff-mcp-server",
+        "rag-eval-mcp-server",
+        "mcp-dlp-framework",
+        "stitchingvoices-mcp",
+        "kapybaragit",
+        "truenas-remote-mcp",
+        "quartermaster-mcp",
+        "brandguardkit-toolkit",
+        "clickambassador-js",
+        "rsim",
+        "nikyu",
+        "gemini-worker-mcp",
+        "toolgraph",
+        "az-gov-mcp",
+        "fbmquant-global-mcp",
+        "ai-support-ticket-assistant",
+        "workbench",
+        "tokemy",
+        "vidact",
+        "qi-mini-desktop",
+        "officepilot-mcp",
+        "blender-gpu-mcp",
+        "billing-mcp-server",
+        "waveglass",
+        "sec-audit",
+        "tetherpress",
+        "my-qwen-agent",
+        "cincel",
+        "ai-engineering-interview-problems",
+        "ai-tax-assistant",
+        "open-figma-bridge",
+        "linux-hardware-assistant",
+        "llm-tool-eval-harness",
+        "enterprise-ai-pilot-to-pnl",
+        "chuhai-express",
+        "gmail-automation-mcp-tools",
+        "futuros-platform",
+        "ticketcollector",
+        "llms-txt-markdown-generator",
+        "risk-capture-voice-agent",
+        "wedge",
+        "hw-assistant"
       ],
-      "occurrences": 147024
+      "occurrences": 147112
     }
   ],
   "informational_note": "LLM03 fires on every tool built from source (a local build has no registry digest by construction). It is provenance, not a vulnerability, and is excluded from flags_detected, the certification gate, and threat advisories."
